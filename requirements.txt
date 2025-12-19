@@ -1,0 +1,6 @@
+streamlit
+spacy==3.7.2
+pandas
+pdfplumber
+python-docx
+openpyxl
